@@ -1,8 +1,18 @@
 # Grotere wensen die nog uitgewerkt moeten worden
 
 ## thema's
-* soort groep, maar niet zo exclusief
-* b.v. TGIF thema, met discussie over de locaties. Deze hoort bij meerdere events
+soort combinatie interesse/tag en groep, gewoon mensen die zelfde interesse hebben
+* naam (hoeft niet uniek te zijn???)
+* pages met informatie (zie pages)
+* owners
+* members
+
+Voorbeelden:
+* **TGIF** thema, met discussie over de locaties. Deze hoort bij meerdere events
+* **NOOIT gedaan** thema, met bucket list items, ideeen, etc
+* **dans** thema met lijst van dans events 
+
+
 
 ## pages
 * met versiebeheer, subpages, beheerders
