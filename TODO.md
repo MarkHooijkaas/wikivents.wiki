@@ -1,14 +1,7 @@
-Dit is een simpele todo lijst van kleine dingetjes die verbeterd kunnen worden. Een soort kladblok dus, voor ideetjes die te klein zijn of te prematuur om een issue van te maken. Als je een issue maakt moet je 
+Dit is een simpele todo lijst van kleine dingetjes die verbeterd kunnen worden. Een soort kladblok dus, voor ideetjes die te klein zijn om een issue van te maken. Als je een issue maakt moet je goede titel beschrijving van hebben, en dit is gewoon een lijstje met korte steekwoorden
 
 * datum mooier tonen
 * tijd van event
+* url als /user/<name>/edit, /event/:<id>/addComment etc, met een sub HttpCallHandler
+* url als /user/:id naast /user/<name>
 
-
-Grotere wensen die nog uitgewerkt moeten worden
-* thema's 
- * soort groep, maar niet zo exclusief
- * b.v. TGIF thema, met discussie over de locaties. Deze hoort bij meerdere events
-* pages 
- * met versiebeheer, subpages, beheerders
- * te hangen aan site, maar ook aan event, thema, userprofiel etc
-* koppeling met datumprikker of eigen datumprikker (maar zodat event nog een open datum heeft)
