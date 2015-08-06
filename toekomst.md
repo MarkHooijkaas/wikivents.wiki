@@ -4,10 +4,11 @@ N.B. De site moet wel simpel en overzichtelijk blijven. Zulke features kunnen bi
 
 ## thema's
 soort combinatie interesse/tag en groep, gewoon mensen die zelfde interesse hebben
-* naam (hoeft niet uniek te zijn???)
+* naam (moet die uniek te zijn? denk het wel)
 * pages met informatie (zie pages)
 * owners
 * members
+* een event kan meerdere thema's hebben, net als tags. B.v. "Dansen" en "Er gaat niets boven het Noorden"
 
 Voorbeelden:
 * **TGIF** thema, met discussie over de locaties. Deze hoort bij meerdere events
