@@ -1,5 +1,7 @@
 # Grotere wensen die nog uitgewerkt moeten worden
 
+N.B. De site moet wel simpel en overzichtelijk blijven. Zulke features kunnen bijvoorbeeld verborgen worden onder geavanceerde instellingen of iets dergelijks.
+
 ## thema's
 soort combinatie interesse/tag en groep, gewoon mensen die zelfde interesse hebben
 * naam (hoeft niet uniek te zijn???)
@@ -21,3 +23,8 @@ Voorbeelden:
 ## datumprikker
 * koppeling met datumprikker.nl of eigen datumprikker
 * event heeft nog een open datum... hoe daar mee om te gaan
+
+## koppeling met externe applicaties
+* facebook, je profiel kunnen doorlinken
+* gmail agenda's
+* ???andere activiteiten site's zoals facebook events, meetup, couchsurfing, ...
