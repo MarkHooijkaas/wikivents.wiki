@@ -13,7 +13,7 @@ Voorbeelden:
 * **TGIF** thema, met discussie over de locaties. Deze hoort bij meerdere events
 * **NOOIT gedaan** thema, met bucket list items, ideeen, etc
 * **dans** thema met lijst van dans events 
-
+* **Er gaat niets boven het Noorden**
 
 
 ## pages
@@ -27,4 +27,7 @@ Voorbeelden:
 ## koppeling met externe applicaties
 * facebook, je profiel kunnen doorlinken
 * gmail agenda's
+ * een publieke agenda (b.v. voor een thema), die mensen kunnen zien in hun eigen agenda
+ * een prive agenda die automatisch wordt bijgehouden als je je inschrijft
 * ???andere activiteiten site's zoals facebook events, meetup, couchsurfing, ...
+* ???LinkedIn voor zakelijke events (vergaderingen, conferenties etc). Hou kan handig prive en zakelijk scheiden???
