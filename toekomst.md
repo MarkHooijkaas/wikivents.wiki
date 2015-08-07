@@ -32,3 +32,6 @@ Voorbeelden:
  * een prive agenda die automatisch wordt bijgehouden als je je inschrijft
 * ???andere activiteiten site's zoals facebook events, meetup, couchsurfing, ...
 * ???LinkedIn voor zakelijke events (vergaderingen, conferenties etc). Hou kan handig prive en zakelijk scheiden???
+
+## Techniek
+* PrivacyStruct, zodat toegang tot velden in de Struct kan worden geregeld.
