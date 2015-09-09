@@ -18,6 +18,8 @@ Voorbeelden:
 * **film** eventueel met genres, of specifieke films 
 * **Er gaat niets boven het Noorden**, of andere (sub)regios, zoals provincie Drenthe, of stad Groningen?
 
+## Regio's
+Het is vaak de wens om te weten welke activiteiten er in de regio zijn. Probleem is wat precies een regio is? Is dat een stad, of een provincie, of meerdere provincies, zoals het Noorden? Je zou ook met afstand kunnen werken, maar dat is vaak niet intuïtief. Voorlopig is het plan om thema ook te gebruiken als regio. Dan kan iemand een regio als een thema aanmaken en kunnen mensen aangeven dat ze geinteresseerd zijn in die regio. Misschien moeten regio's echter toch anders worden aangepakt, zodat je ook met subregio's kan werken en er 1 unieke manier is om regio vast te leggen.
 
 ## pages
 Eigenlijk zou het mooi zijn als je een wiki kan bouwen. Voornaamste is om dit te doen bij thema's, maar zou ook bij event kunnen. Wie heeft dan welke rechten? 
