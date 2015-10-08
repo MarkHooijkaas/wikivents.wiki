@@ -2,25 +2,12 @@
 
 N.B. De site moet wel simpel en overzichtelijk blijven. Zulke features kunnen bijvoorbeeld verborgen worden onder geavanceerde instellingen of iets dergelijks.
 
-## Regio's
-Het is vaak de wens om te weten welke activiteiten er in de regio zijn. Probleem is wat precies een regio is? Is dat een stad, of een provincie, of meerdere provincies, zoals het Noorden? Je zou ook met afstand kunnen werken, maar dat is vaak niet intuïtief. Voorlopig is het plan om thema ook te gebruiken als regio. Dan kan iemand een regio als een thema aanmaken en kunnen mensen aangeven dat ze geinteresseerd zijn in die regio. Misschien moeten regio's echter toch anders worden aangepakt, zodat je ook met subregio's kan werken en er 1 unieke manier is om regio vast te leggen.
+- [[Openbare activiteiten]]
+- [[Regio's]]
+- [[Wikipagina's]]
+- [[Externe applicatie's]]
 
-## pages
-Eigenlijk zou het mooi zijn als je een wiki kan bouwen. Voornaamste is om dit te doen bij thema's, maar zou ook bij event kunnen. Wie heeft dan welke rechten? 
-* met versiebeheer, subpages, beheerders
-* te hangen aan site, maar ook aan event, thema, userprofiel etc
 
-## datumprikker
-* koppeling met datumprikker.nl of eigen datumprikker
-* event heeft nog een open datum... hoe daar mee om te gaan
-
-## koppeling met externe applicaties
-* facebook, je profiel kunnen doorlinken, eventueel events van facebook kunnen gebruiken
-* gmail agenda's
- * een publieke agenda (b.v. voor een thema), die mensen kunnen zien in hun eigen agenda
- * een prive agenda die automatisch wordt bijgehouden als je je inschrijft
-* ???andere activiteiten site's zoals facebook events, meetup, couchsurfing, ...
-* ???LinkedIn voor zakelijke events (vergaderingen, conferenties etc). Hoe kan je handig prive en zakelijk scheiden???
 
 ## Techniek
 * PrivacyStruct, zodat toegang tot velden in de Struct kan worden geregeld.
