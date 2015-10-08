@@ -6,12 +6,9 @@ N.B. De site moet wel simpel en overzichtelijk blijven. Zulke features kunnen bi
 - [[Regio's]]
 - [[Wikipagina's]]
 - [[Externe applicatie's]]
+- [[Besloten activiteiten en thema's]]
 
 
 
 ## Techniek
 * PrivacyStruct, zodat toegang tot velden in de Struct kan worden geregeld.
-
-## Prive activiteiten 
-Prive activiteiten voor b.v. besloten verjaardagfeestje, alleen voor vrienden of klein eetclubje.
-etc
