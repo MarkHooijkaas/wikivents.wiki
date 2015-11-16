@@ -1,5 +1,7 @@
 # gastvrouw/gastheer
 Gewone gebruiker zonder extra rechten
+- krijgt CC van welkomst mail bij inschrijving van nieuwe leden
+- krijgt mailt gericht aan help@wikivents.nl (of info of nog nader te bepalden email adres).
 - welkom heten nieuwe leden
 - beantwoorden van vragen
   - over de site
@@ -8,6 +10,7 @@ Gewone gebruiker zonder extra rechten
 
 # vertrouwenspersoon? 
 Krijgt input van functioneel en technisch beheerders
+- Krijgt mailtjes gericht aan meldpunt@wikivents.nl
 - beslissen over misbruik
 - beslissen over blokkeren user
 - beslissen over verwijderen user/activiteit
