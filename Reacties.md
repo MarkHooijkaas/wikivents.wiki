@@ -3,6 +3,7 @@ Het idee is om een generiek Reactie mechanisme te hebben. Een reactie kan gaan o
 - type
 - gebruiker
 - commentaar
+
 Er valt te denken aan o.a. de volgende reactie types:
 - Like (vervangt huidige like lijst)
 - Algemeen commentaar (vervangt huidige reactielijst, is dit ook wenselijk voor gebruikers?)
