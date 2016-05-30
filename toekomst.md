@@ -6,7 +6,7 @@ N.B. De site moet wel simpel en overzichtelijk blijven. Zulke features kunnen bi
 - [[Regio's]]
 - [[Wikipagina's]]
 - [[Externe applicatie's]]
-- [[Besloten activiteiten en thema's]]
+- [[DONEL Besloten activiteiten en thema's]]
 
 
 
